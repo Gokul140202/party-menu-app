@@ -1,0 +1,84 @@
+/* Dish card layout */
+.dish-card {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+}
+
+
+.dish-card:hover {
+  transform: scale(1.01);
+}
+
+.dish-info {
+  flex: 1;
+  padding-right: 10px;
+}
+
+.dish-name {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  color: #222;
+}
+
+.dish-desc {
+  font-size: 13px;
+  color: #666;
+  margin: 4px 0 8px;
+}
+
+.dish-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Buttons */
+.dish-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.add-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  background-color: #28a745; /* green */
+  color: white;
+}
+
+.add-btn:hover {
+  background-color: #218838;
+}
+
+.dish-card.selected .add-btn {
+  background-color: #dc3545; /* red for remove */
+}
+
+.ingredient-btn {
+  padding: 6px 12px;
+  border: 1px solid #f4a261;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  background-color: #fff8f0;
+  color: #e76f51;
+}
+
+.ingredient-btn:hover {
+  background-color: #ffe5d0;
+}
